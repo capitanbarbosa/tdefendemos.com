@@ -5,6 +5,7 @@ interface BlogPostProps {
   image: string;
   date: string;
   description: string;
+  link: string;
 }
 
 const BlogPost: React.FC<BlogPostProps> = ({
@@ -12,6 +13,7 @@ const BlogPost: React.FC<BlogPostProps> = ({
   image,
   date,
   description,
+  link,
 }) => {
   return (
     <div className="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -30,60 +32,69 @@ const BlogPost: React.FC<BlogPostProps> = ({
 const Blog: React.FC = () => {
   const blogPosts = [
     {
-      title: "Seminario de Investigación",
-      image: "/images/blog/semi+inv.jpg",
+      title: "Cronograma Académico",
+      image: "/images/blog/Slide1.jpeg",
       date: "2024-03-15",
       description:
-        "Participación en seminario de investigación jurídica con expertos del sector.",
+        "Cronograma de actividades académicas y eventos jurídicos programados.",
+      link: "https://drive.google.com/file/d/1iYrQf24k64Lj-sCSjGxMO1og7k11JPz7/view?usp=sharing",
+    },
+    {
+      title: "Universidad del Norte",
+      image: "/images/blog/Slide1 (1).jpeg",
+
+      date: "2024-03-10",
+      description:
+        "Colaboración académica con la Universidad del Norte en programas de derecho.",
+      link: "https://drive.google.com/file/d/1vGsRrrw7DeNHIEIZYmO23Ct7ySBLoJDJ/view?usp=sharing",
+    },
+    {
+      title: "RedCOLSI - EDESI XIX",
+      image: "/images/blog/unad.jpg",
+      date: "2024-03-05",
+      description:
+        "Constancia de participación en el encuentro departamental de semilleros de investigación.",
+      link: "https://drive.google.com/file/d/1ZRcL1040ZHDH2HFqRaJC0Ro465kT973j/view?usp=sharing",
+    },
+    {
+      title: "XIV Encuentro de la Red de Grupos",
+      image: "/images/blog/inv+jurdica (1).jpg",
+      date: "2024-02-28",
+      description:
+        "Reconocimiento a Andrés Felipe Soto Barrios por su participación en la red de investigación jurídica.",
+      link: "https://drive.google.com/file/d/1PI8LRKdga0w_9j5URkWdKClsPajuTTj_/view?usp=sharing",
+    },
+    {
+      title: "Semilleros de Investigación",
+      image: "/images/blog/semi+inv.jpg",
+      date: "2024-02-20",
+      description:
+        "Certificado de mérito en semilleros de investigación jurídica y reconocimiento académico.",
+      link: "https://drive.google.com/file/d/1MydNGDYtnsjTelTcK0zg3IdwPaeqTcFH/view?usp=sharing",
     },
     {
       title: "Misión Jurídica",
       image: "/images/blog/mision+juridca.jpg",
-      date: "2024-03-10",
-      description:
-        "Conferencia sobre los desafíos actuales de la misión jurídica en Colombia.",
-    },
-    {
-      title: "Congreso CECAR",
-      image: "/images/blog/cecar (1).jpg",
-      date: "2024-03-05",
-      description:
-        "Representación en el congreso jurídico organizado por CECAR.",
-    },
-    {
-      title: "Investigación Jurídica",
-      image: "/images/blog/inv+jurdica (1).jpg",
-      date: "2024-02-28",
-      description:
-        "Presentación de proyectos de investigación jurídica en contextos académicos.",
-    },
-    {
-      title: "Encuentro Nacional de Investigación",
-      image: "/images/blog/enisi (1).jpg",
-      date: "2024-02-20",
-      description:
-        "Participación en el Encuentro Nacional de Investigación del Sistema de Investigación.",
-    },
-    {
-      title: "Colaboración UNAD",
-      image: "/images/blog/unad.jpg",
       date: "2024-02-15",
       description:
-        "Alianza estratégica con la Universidad Nacional Abierta y a Distancia.",
+        "Reconocimiento por participación en la Misión Jurídica y su aporte al derecho.",
+      link: "https://drive.google.com/file/d/1p0izOFc-c6NvBcIm5lbCdp7xoU5mZ-1a/view?usp=sharing",
     },
     {
-      title: "Conferencia de Derecho",
-      image: "/images/blog/Slide1.jpeg",
+      title: "La Red RIMA y RedCOLCI",
+      image: "/images/blog/cecar (1).jpg",
       date: "2024-02-10",
       description:
-        "Participación en conferencia sobre avances en derecho constitucional.",
+        "Certificación de colaboración con múltiples instituciones académicas en investigación jurídica.",
+      link: "https://drive.google.com/file/d/1nzzJ-mgYFPQIqZVtFjHF6iq4u1zL662U/view?usp=sharing",
     },
     {
-      title: "Congreso Internacional",
-      image: "/images/blog/Slide1 (1).jpeg",
+      title: "Resultados Preliminares ENISI 2022",
+      image: "/images/blog/enisi (1).jpg",
       date: "2024-02-05",
       description:
-        "Representación en congreso internacional sobre derecho comparado.",
+        "Publicación de resultados preliminares del Encuentro Nacional de Investigación RedCOLSI.",
+      link: "https://drive.google.com/file/d/1jXcjJZT0AyKVhUSKrF09k6Zs6yzlyipn/view?usp=sharing",
     },
   ];
 
@@ -117,24 +128,33 @@ const Blog: React.FC = () => {
                 key={index}
                 className="bg-white shadow-sm rounded-sm overflow-hidden hover:shadow-md transition-shadow"
               >
-                <div className="aspect-w-16 aspect-h-9">
-                  <img
-                    src={post.image}
-                    alt={post.title}
-                    className="w-full h-48 object-cover"
-                  />
-                </div>
-                <div className="p-4">
-                  <div className="text-xs text-gray-500 mb-1">
-                    {new Date(post.date).toLocaleDateString("es-CO", {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    })}
+                <a
+                  href={post.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block"
+                >
+                  <div className="aspect-w-16 aspect-h-9">
+                    <img
+                      src={post.image}
+                      alt={post.title}
+                      className="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                    />
                   </div>
-                  <h3 className="text-lg font-medium mb-1">{post.title}</h3>
-                  <p className="text-sm text-gray-600">{post.description}</p>
-                </div>
+                  <div className="p-4">
+                    <div className="text-xs text-gray-500 mb-1">
+                      {new Date(post.date).toLocaleDateString("es-CO", {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      })}
+                    </div>
+                    <h3 className="text-lg font-medium mb-1 hover:text-blue-600 transition-colors">
+                      {post.title}
+                    </h3>
+                    <p className="text-sm text-gray-600">{post.description}</p>
+                  </div>
+                </a>
               </div>
             ))}
           </div>
