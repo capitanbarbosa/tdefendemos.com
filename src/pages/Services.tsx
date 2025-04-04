@@ -33,48 +33,48 @@ const ServiceCard = ({
 const Services: React.FC = () => {
   const services = [
     {
-      title: "Sistema de Derechos Humanos",
-      image: "/images/services/human-rights.jpg",
+      title: "Sistema Interamericano de Derechos Humanos",
+      image: "/images/servicios/1.png",
       link: "/contacto",
     },
     {
       title: "Derecho Constitucional",
-      image: "/images/services/constitutional.jpg",
+      image: "/images/servicios/2.png",
       link: "/contacto",
     },
     {
       title: "Derecho Penal",
-      image: "/images/services/criminal.jpg",
+      image: "/images/servicios/3.png",
       link: "/contacto",
     },
     {
       title: "Derecho Privado",
-      image: "/images/services/private.jpg",
+      image: "/images/servicios/4 (1).png",
       link: "/contacto",
     },
     {
       title: "Derecho Disciplinario",
-      image: "/images/services/disciplinary.jpg",
+      image: "/images/servicios/5.png",
       link: "/contacto",
     },
     {
       title: "Derecho Público",
-      image: "/images/services/public.jpg",
+      image: "/images/servicios/6.png",
       link: "/contacto",
     },
     {
       title: "Derecho Laboral",
-      image: "/images/services/labor.jpg",
+      image: "/images/servicios/7.png",
       link: "/contacto",
     },
     {
       title: "Reclamos Administrativos",
-      image: "/images/services/administrative.jpg",
+      image: "/images/servicios/8.png",
       link: "/contacto",
     },
     {
       title: "Derecho Contravencional",
-      image: "/images/services/contravention.jpg",
+      image: "/images/servicios/9.png",
       link: "/contacto",
     },
   ];
