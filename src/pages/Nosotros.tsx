@@ -7,7 +7,9 @@ const Nosotros = () => {
       <div className="relative">
         <div
           className="bg-cover bg-center h-[500px] flex items-center justify-center text-white"
-          style={{ backgroundImage: "url('/images/nosotros/law-library.jpg')" }}
+          style={{
+            backgroundImage: "url('/images/nosotros/law+1+banner.png')",
+          }}
         >
           <div className="text-center p-6 max-w-lg">
             <h1 className="text-2xl font-bold mb-2">
@@ -53,7 +55,7 @@ const Nosotros = () => {
           </div>
           <div className="flex justify-end">
             <img
-              src="/images/nosotros/gavel.jpg"
+              src="/images/nosotros/law+4.png"
               alt="Martillo de juez"
               className="rounded-lg max-w-full h-auto"
             />
@@ -66,7 +68,7 @@ const Nosotros = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="order-2 md:order-1">
             <img
-              src="/images/nosotros/lady-justice.jpg"
+              src="/images/nosotros/law+7.png"
               alt="Estatua de la justicia"
               className="rounded-lg max-w-full h-auto"
             />
@@ -111,7 +113,7 @@ const Nosotros = () => {
           </div>
           <div className="flex justify-end">
             <img
-              src="/images/nosotros/law-books.jpg"
+              src="/images/nosotros/4.png"
               alt="Libros de derecho"
               className="rounded-lg max-w-full h-auto"
             />
