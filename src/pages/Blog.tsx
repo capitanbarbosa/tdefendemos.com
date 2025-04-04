@@ -143,35 +143,34 @@ const Blog: React.FC = () => {
 
       {/* Teeth separator for Gallery section */}
       <div className="relative">
-        <div className="absolute bottom-0 left-0 right-0">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1440 48"
-            preserveAspectRatio="none"
-            className="w-full h-12"
-          >
-            <path
-              d="M0,0 L30,16 L60,0 L90,16 L120,0 L150,16 L180,0 L210,16 L240,0 L270,16 L300,0 L330,16 L360,0 L390,16 L420,0 L450,16 L480,0 L510,16 L540,0 L570,16 L600,0 L630,16 L660,0 L690,16 L720,0 L750,16 L780,0 L810,16 L840,0 L870,16 L900,0 L930,16 L960,0 L990,16 L1020,0 L1050,16 L1080,0 L1110,16 L1140,0 L1170,16 L1200,0 L1230,16 L1260,0 L1290,16 L1320,0 L1350,16 L1380,0 L1410,16 L1440,0 L1440,48 L0,48 Z"
-              fill="#1a1a1a"
-            ></path>
-          </svg>
-        </div>
-        <div className="bg-gray-100 h-48 flex items-center justify-center relative">
-          <h2 className="text-3xl font-bold text-white z-10 relative">
-            GALERÍA
-          </h2>
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-200 to-gray-800 opacity-80">
-            <img
-              src="/images/blog/law+1+banner (4).png"
-              alt="Ley"
-              className="w-full h-full object-cover opacity-20"
-            />
+        <div className="relative w-full h-[400px] overflow-hidden">
+          <img
+            src="/images/blog/law+1+banner (4).png"
+            alt="Lady Justice"
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-black bg-opacity-40"></div>
+          <div className="absolute inset-0 flex items-center justify-center">
+            <h2 className="text-5xl font-bold text-white tracking-wider">
+              GALERÍA
+            </h2>
+          </div>
+          <div className="absolute bottom-0 left-0 right-0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 1440 48"
+              preserveAspectRatio="none"
+              className="w-full h-12"
+              fill="white"
+            >
+              <path d="M0,0 L30,16 L60,0 L90,16 L120,0 L150,16 L180,0 L210,16 L240,0 L270,16 L300,0 L330,16 L360,0 L390,16 L420,0 L450,16 L480,0 L510,16 L540,0 L570,16 L600,0 L630,16 L660,0 L690,16 L720,0 L750,16 L780,0 L810,16 L840,0 L870,16 L900,0 L930,16 L960,0 L990,16 L1020,0 L1050,16 L1080,0 L1110,16 L1140,0 L1170,16 L1200,0 L1230,16 L1260,0 L1290,16 L1320,0 L1350,16 L1380,0 L1410,16 L1440,0 L1440,48 L0,48 Z"></path>
+            </svg>
           </div>
         </div>
       </div>
 
       {/* Gallery Section */}
-      <div className="bg-gray-50 py-12">
+      <div className="bg-white py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {galleryImages.map((image, index) => (
