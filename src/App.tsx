@@ -8,6 +8,7 @@ import Team from "./pages/Team";
 import Publications from "./pages/Publications";
 import Blog from "./pages/Blog";
 import Contact from "./pages/Contact";
+import Nosotros from "./pages/Nosotros";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
             <Route path="/publicaciones" element={<Publications />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/contacto" element={<Contact />} />
+            <Route path="/nosotros" element={<Nosotros />} />
           </Routes>
         </main>
         <Footer />

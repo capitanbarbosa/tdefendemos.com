@@ -5,7 +5,7 @@ const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    { name: "Nosotros", path: "/" },
+    { name: "Nosotros", path: "/nosotros" },
     { name: "Servicios", path: "/servicios" },
     { name: "Nuestro Equipo", path: "/nuestro-equipo" },
     { name: "Publicaciones", path: "/publicaciones" },
