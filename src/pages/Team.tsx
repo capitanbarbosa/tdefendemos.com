@@ -55,7 +55,7 @@ const Team: React.FC = () => {
     {
       name: "Dr. Oswaldo Enrique Ortiz Colón",
       image:
-        "/images/nuestro-equipo/WhatsApp+Image+2024-03-20+at+5.51.58+PM-2.jpeg",
+        "/images/nuestro-equipo/WhatsApp+Image+2024-03-20+at+5.51.59+PM.jpeg",
       title: "Abogado Senior",
       credentials: [
         "Director del Departamento de Derecho Público de la Universidad Libre seccional Cartagena. Abogado Constitucionalista, Máster en Derecho y Ciencias Penales",
@@ -65,7 +65,8 @@ const Team: React.FC = () => {
     {
       name: "Andrés Felipe Soto Barrios",
       image:
-        "/images/nuestro-equipo/WhatsApp+Image+2024-03-20+at+5.51.59+PM.jpeg",
+        "/images/nuestro-equipo/WhatsApp+Image+2024-03-20+at+5.51.58+PM-2.jpeg",
+
       title: "Socio Jurídico | Abogado & Consultor",
       credentials: [],
       email: "",

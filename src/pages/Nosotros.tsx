@@ -42,10 +42,10 @@ const Nosotros = () => {
       {/* Nosotros Section */}
       <div className="container mx-auto px-4 pt-0 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div>
+          <div className="flex flex-col justify-center h-full">
             <h2 className="text-2xl font-bold mb-6">NOSOTROS</h2>
-            <div className="mb-6">
-              <p className="mb-4">
+            <div>
+              <p>
                 <span className="font-bold">T-OFFENDEMOS</span> es una firma de
                 abogados que se centra en ofrecer una experiencia legal
                 personalizada y efectiva, priorizando la comunicación, el
@@ -55,12 +55,14 @@ const Nosotros = () => {
               </p>
             </div>
           </div>
-          <div className="flex justify-end">
-            <img
-              src="/images/nosotros/law+4.png"
-              alt="Martillo de juez"
-              className="rounded-lg max-w-full h-auto"
-            />
+          <div className="flex justify-center items-center">
+            <div className="w-[500px] h-[500px] overflow-hidden rounded-lg">
+              <img
+                src="/images/nosotros/law+4.png"
+                alt="Martillo de juez"
+                className="object-cover w-full h-full"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -68,16 +70,18 @@ const Nosotros = () => {
       {/* Misión Section */}
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div className="order-2 md:order-1">
-            <img
-              src="/images/nosotros/law+7.png"
-              alt="Estatua de la justicia"
-              className="rounded-lg max-w-full h-auto"
-            />
+          <div className="order-2 md:order-1 flex justify-center items-center">
+            <div className="w-[500px] h-[500px] overflow-hidden rounded-lg">
+              <img
+                src="/images/nosotros/law+7.png"
+                alt="Estatua de la justicia"
+                className="object-cover w-full h-full"
+              />
+            </div>
           </div>
-          <div className="order-1 md:order-2">
+          <div className="order-1 md:order-2 flex flex-col justify-center h-full">
             <h2 className="text-2xl font-bold mb-6">MISIÓN</h2>
-            <p className="mb-4">
+            <p>
               Nuestra misión es proporcionar servicios jurídicos de alta
               calidad, basados en los valores de comunicación efectiva,
               compromiso, integridad y persistencia, para la defensa y
@@ -98,9 +102,9 @@ const Nosotros = () => {
       {/* Visión Section */}
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div>
+          <div className="flex flex-col justify-center h-full">
             <h2 className="text-2xl font-bold mb-6">VISIÓN</h2>
-            <p className="mb-4">
+            <p>
               Primordialmente, prestamos de todo tipo de servicios jurídicos,
               como consultoría, asesoría y representación legal, pero también
               tenemos un enfoque complementario de marketing, en donde les
@@ -113,12 +117,14 @@ const Nosotros = () => {
               talento humano que la opera.
             </p>
           </div>
-          <div className="flex justify-end">
-            <img
-              src="/images/nosotros/4.png"
-              alt="Libros de derecho"
-              className="rounded-lg max-w-full h-auto"
-            />
+          <div className="flex justify-center items-center">
+            <div className="w-[500px] h-[500px] overflow-hidden rounded-lg">
+              <img
+                src="/images/nosotros/4.png"
+                alt="Libros de derecho"
+                className="object-cover w-full h-full"
+              />
+            </div>
           </div>
         </div>
       </div>
