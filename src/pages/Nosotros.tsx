@@ -25,20 +25,22 @@ const Nosotros = () => {
         <div className="absolute bottom-0 left-0 right-0">
           <svg
             xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1440 320"
+            viewBox="0 0 1440 70"
             className="w-full"
+            preserveAspectRatio="none"
+            style={{ display: "block", marginBottom: "-1px" }}
           >
             <path
               fill="#ffffff"
               fillOpacity="1"
-              d="M0,160L1440,32L1440,320L0,320Z"
+              d="M0,70 L1440,70 L1440,0 C1200,30 960,45 720,45 C480,45 240,30 0,0 L0,70 Z"
             ></path>
           </svg>
         </div>
       </div>
 
       {/* Nosotros Section */}
-      <div className="container mx-auto px-4 py-12">
+      <div className="container mx-auto px-4 pt-0 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div>
             <h2 className="text-2xl font-bold mb-6">NOSOTROS</h2>
