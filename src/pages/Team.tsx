@@ -67,7 +67,7 @@ const Team: React.FC = () => {
       image:
         "/images/nuestro-equipo/WhatsApp+Image+2024-03-20+at+5.51.58+PM-2.jpeg",
 
-      title: "Socio Jurídico | Abogado & Consultor",
+      title: "Socio Fundador | Abogado & Consultor",
       credentials: [],
       email: "",
     },
@@ -75,7 +75,7 @@ const Team: React.FC = () => {
       name: "Elina Marcela Meriño Ortega",
       image:
         "/images/nuestro-equipo/WhatsApp+Image+2024-03-20+at+5.55.13+PM.jpeg",
-      title: "Especialista en Administración & Gerencia",
+      title: "Socia Fundadora | Especialista en Administración & Gerencia",
       credentials: [],
       email: "",
     },
