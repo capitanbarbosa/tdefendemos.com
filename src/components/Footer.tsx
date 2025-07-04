@@ -122,8 +122,8 @@ const Footer: React.FC = () => {
             <h3 className="text-xl font-bold mb-4">Contacto</h3>
             <address className="text-gray-300 not-italic">
               <p>Cartagena, Colombia</p>
-              <p>Email: info@tdefendemos.com</p>
-              <p>Tel: +57 (xxx) xxx-xxxx</p>
+              <p>Email: T-DEFENDEMOS@outlook.com</p>
+              <p>Tel: +57 (310) 275-8946</p>
             </address>
           </div>
         </div>

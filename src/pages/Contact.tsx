@@ -154,11 +154,11 @@ const Contact: React.FC = () => {
                 </p>
                 <p className="flex items-center text-gray-600">
                   <span className="font-medium mr-2">Email:</span>
-                  info@tdefendemos.com
+                  T-DEFENDEMOS@outlook.com
                 </p>
                 <p className="flex items-center text-gray-600">
                   <span className="font-medium mr-2">Teléfono:</span>
-                  +57 (xxx) xxx-xxxx
+                  +57 (310) 275-8946
                 </p>
                 <p className="flex items-center text-gray-600">
                   <span className="font-medium mr-2">Horario:</span>
