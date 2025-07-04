@@ -46,7 +46,7 @@ const Nosotros = () => {
             <h2 className="text-2xl font-bold mb-6">NOSOTROS</h2>
             <div>
               <p>
-                <span className="font-bold">T-OFFENDEMOS</span> es una firma de
+                <span className="font-bold">T-DEFENDEMOS</span> es una firma de
                 abogados que se centra en ofrecer una experiencia legal
                 personalizada y efectiva, priorizando la comunicación, el
                 compromiso, la integridad y la persistencia en la defensa y
