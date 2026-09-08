@@ -1,34 +1,5 @@
 import React from "react";
 
-interface BlogPostProps {
-  title: string;
-  image: string;
-  date: string;
-  description: string;
-  link: string;
-}
-
-const BlogPost: React.FC<BlogPostProps> = ({
-  title,
-  image,
-  date,
-  description,
-  link,
-}) => {
-  return (
-    <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-      <div className="aspect-w-16 aspect-h-9">
-        <img src={image} alt={title} className="w-full h-full object-cover" />
-      </div>
-      <div className="p-6">
-        <div className="text-sm text-gray-500 mb-2">{date}</div>
-        <h3 className="text-xl font-bold mb-2">{title}</h3>
-        <p className="text-gray-600">{description}</p>
-      </div>
-    </div>
-  );
-};
-
 const Blog: React.FC = () => {
   const blogPosts = [
     {
