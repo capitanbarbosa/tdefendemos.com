@@ -1,13 +1,21 @@
 import React, { useState } from "react";
 
 const Contact: React.FC = () => {
-  const [formData, setFormData] = useState({
+  const initialFormData = {
     name: "",
     email: "",
     phone: "",
     subject: "",
     message: "",
+    website: "",
+  };
+  const [formData, setFormData] = useState({
+    ...initialFormData,
   });
+  const [submitStatus, setSubmitStatus] = useState<
+    "idle" | "sending" | "success" | "error"
+  >("idle");
+  const [submitMessage, setSubmitMessage] = useState("");
 
   const handleChange = (
     e: React.ChangeEvent<
@@ -21,10 +29,41 @@ const Contact: React.FC = () => {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission here
-    console.log("Form submitted:", formData);
+    setSubmitStatus("sending");
+    setSubmitMessage("");
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+      const result = await response.json().catch(() => null);
+
+      if (!response.ok) {
+        throw new Error(
+          result?.error ||
+            "No pudimos enviar el mensaje. Inténtalo nuevamente."
+        );
+      }
+
+      setFormData(initialFormData);
+      setSubmitStatus("success");
+      setSubmitMessage(
+        "Mensaje enviado. Nos pondremos en contacto contigo pronto."
+      );
+    } catch (error) {
+      setSubmitStatus("error");
+      setSubmitMessage(
+        error instanceof Error && error.message.startsWith("No ")
+          ? error.message
+          : "No pudimos enviar el mensaje. Inténtalo nuevamente."
+      );
+    }
   };
 
   return (
@@ -54,6 +93,7 @@ const Contact: React.FC = () => {
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
+                  maxLength={100}
                   className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"
                   required
                 />
@@ -72,6 +112,7 @@ const Contact: React.FC = () => {
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
+                  maxLength={254}
                   className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"
                   required
                 />
@@ -90,6 +131,7 @@ const Contact: React.FC = () => {
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
+                  maxLength={40}
                   className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"
                 />
               </div>
@@ -129,14 +171,48 @@ const Contact: React.FC = () => {
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
+                  minLength={10}
+                  maxLength={5000}
                   rows={4}
                   className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"
                   required
                 ></textarea>
               </div>
 
-              <button type="submit" className="w-full btn btn-primary">
-                Enviar mensaje
+              <div className="absolute -left-[10000px]" aria-hidden="true">
+                <label htmlFor="website">Sitio web</label>
+                <input
+                  type="text"
+                  id="website"
+                  name="website"
+                  value={formData.website}
+                  onChange={handleChange}
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+              </div>
+
+              {submitMessage && (
+                <p
+                  className={
+                    submitStatus === "success"
+                      ? "text-sm text-green-700"
+                      : "text-sm text-red-700"
+                  }
+                  role={submitStatus === "error" ? "alert" : "status"}
+                >
+                  {submitMessage}
+                </p>
+              )}
+
+              <button
+                type="submit"
+                className="w-full btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
+                disabled={submitStatus === "sending"}
+              >
+                {submitStatus === "sending"
+                  ? "Enviando..."
+                  : "Enviar mensaje"}
               </button>
             </form>
           </div>
