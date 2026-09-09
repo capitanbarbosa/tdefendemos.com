@@ -230,7 +230,12 @@ const Contact: React.FC = () => {
                 </p>
                 <p className="flex items-center text-gray-600">
                   <span className="font-medium mr-2">Email:</span>
-                  T-DEFENDEMOS@outlook.com
+                  <a
+                    href="mailto:T-DEFENDEMOS@outlook.com"
+                    className="hover:text-blue-700 hover:underline"
+                  >
+                    T-DEFENDEMOS@outlook.com
+                  </a>
                 </p>
                 <p className="flex items-center text-gray-600">
                   <span className="font-medium mr-2">Teléfono:</span>
