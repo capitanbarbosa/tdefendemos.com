@@ -207,7 +207,7 @@ const Contact: React.FC = () => {
 
               <button
                 type="submit"
-                className="w-full btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
+                className="w-full rounded-md bg-primary px-6 py-3 font-medium text-white transition-colors hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-60"
                 disabled={submitStatus === "sending"}
               >
                 {submitStatus === "sending"
