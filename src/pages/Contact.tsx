@@ -1,5 +1,11 @@
 import React, { useState } from "react";
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 const Contact: React.FC = () => {
   const initialFormData = {
     name: "",
@@ -56,6 +62,9 @@ const Contact: React.FC = () => {
       setSubmitMessage(
         "Mensaje enviado. Nos pondremos en contacto contigo pronto."
       );
+      window.gtag?.("event", "conversion", {
+        send_to: "AW-18439351966/Y86tCKWT1vQcEJ7dyNhE",
+      });
     } catch (error) {
       setSubmitStatus("error");
       setSubmitMessage(
