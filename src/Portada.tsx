@@ -14,6 +14,11 @@ export default function Portada() {
   const menu = useRef<HTMLDetailsElement>(null);
 
   useEffect(() => {
+    if (section === "penal" || isPractice) {
+      const slug = section === "penal" ? "litigio-penal" : section.slice("practica/".length);
+      window.location.replace("/areas-" + slug + ".html");
+      return;
+    }
     const previousTitle = document.title;
     document.title = (isPenal ? "Defensa penal y representación de víctimas" : isPractice ? document.getElementById(section)?.querySelector("h1")?.textContent : "Abogados en Cartagena") + " | T•DEFENDEMOS";
     if (menu.current) menu.current.open = false;
@@ -93,59 +98,59 @@ export default function Portada() {
 <div className="card">
 <h3>Litigio penal</h3>
 <p>Defensa de personas investigadas o acusadas y representación de quienes buscan intervenir como víctimas.</p>
-<a className="text" href="#penal">Ver defensa y representación de víctimas</a>
+<a className="text" href="/areas-litigio-penal.html">Ver defensa y representación de víctimas</a>
 </div>
 <div className="card">
 <h3>Derecho disciplinario</h3>
 <p>Estudio de la actuación y acompañamiento frente a investigaciones, decisiones y recursos disciplinarios.</p>
-<a className="text" href="#contacto">Consultar un asunto disciplinario</a>
+<a className="text" href="/areas-derecho-disciplinario.html">Ver derecho disciplinario</a>
 </div>
 <div className="card">
 <h3>Sistema Interamericano de Derechos Humanos</h3>
 <p>Evaluación de hechos, actuaciones internas y soportes para estudiar posibles vías de protección internacional.</p>
-<a className="text" href="#contacto">Consultar sobre derechos humanos</a>
+<a className="text" href="/areas-sistema-interamericano.html">Ver Sistema Interamericano</a>
 </div>
 </div>
 <section className="directory">
 <h2>Otras áreas de práctica</h2>
 <div className="tiles">
-<a className="tile" href="#practica/derecho-contravencional">
+<a className="tile" href="/areas-derecho-contravencional.html">
 <h3>Derecho contravencional</h3>
 <p>Defensa frente a comparendos y medidas correctivas.</p>
 </a>
-<a className="tile" href="#practica/derecho-constitucional-y-tutela">
+<a className="tile" href="/areas-derecho-constitucional-y-tutela.html">
 <h3>Derecho constitucional y tutela</h3>
 <p>Acciones para proteger sus derechos fundamentales.</p>
 </a>
-<a className="tile" href="#practica/tramites-catastrales">
+<a className="tile" href="/areas-tramites-catastrales.html">
 <h3>Trámites catastrales</h3>
 <p>Revisión y actualización de la información de su predio.</p>
 </a>
-<a className="tile" href="#practica/prescripcion-caducidad">
+<a className="tile" href="/areas-prescripcion-caducidad.html">
 <h3>Prescripción y caducidad de multas e impuestos</h3>
 <p>Estudio de los plazos para sancionar, determinar o cobrar.</p>
 </a>
-<a className="tile" href="#practica/derecho-privado">
+<a className="tile" href="/areas-derecho-privado.html">
 <h3>Derecho privado</h3>
 <p>Asesoría en contratos, obligaciones y conflictos entre particulares.</p>
 </a>
-<a className="tile" href="#practica/derecho-publico">
+<a className="tile" href="/areas-derecho-publico.html">
 <h3>Derecho público</h3>
 <p>Representación en controversias con el Estado.</p>
 </a>
-<a className="tile" href="#practica/derecho-laboral">
+<a className="tile" href="/areas-derecho-laboral.html">
 <h3>Derecho laboral</h3>
 <p>Orientación en contratos de trabajo, prestaciones y despidos.</p>
 </a>
-<a className="tile" href="#practica/reclamos-administrativos">
+<a className="tile" href="/areas-reclamos-administrativos.html">
 <h3>Reclamos administrativos</h3>
 <p>Peticiones y recursos ante las autoridades.</p>
 </a>
-<a className="tile" href="#practica/creacion-de-empresa">
+<a className="tile" href="/areas-creacion-de-empresa.html">
 <h3>Creación de empresa</h3>
 <p>Acompañamiento en la constitución y formalización de su negocio.</p>
 </a>
-<a className="tile" href="#practica/marketing-juridico">
+<a className="tile" href="/areas-marketing-juridico.html">
 <h3>Marketing para firmas de abogados</h3>
 <p>Estrategia para comunicar sus servicios y llegar a nuevos clientes.</p>
 </a>
