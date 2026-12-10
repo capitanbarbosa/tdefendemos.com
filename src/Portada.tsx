@@ -158,12 +158,12 @@ export default function Portada() {
 <p className="ey">Biblioteca jurídica</p>
 <h2>El trabajo escrito de nuestro equipo</h2>
 <p>Conozca las obras y artículos de los integrantes de la firma.</p>
-<a href="/publicaciones" target="_blank" rel="noopener">Ver publicaciones</a>
+<a href="/publicaciones" target="_blank" rel="noopener noreferrer">Ver publicaciones</a>
 </div>
 <div className="book">
 <h3>Delitos sexuales, tipicidad e imputación objetiva</h3>
 <p>Alfonso Montes Camelo y Andrés Felipe Soto Barrios</p>
-<a href="/nuestro-equipo" target="_blank" rel="noopener">Conocer al equipo</a>
+<a href="/nuestro-equipo" target="_blank" rel="noopener noreferrer">Conocer al equipo</a>
 </div>
 </div>
 </section>
@@ -292,7 +292,7 @@ export default function Portada() {
 <h2 id="ctitle">{contactLabel}</h2>
 <p>Lunes a viernes, de 8:00 a. m. a 6:00 p. m.</p>
 <div className="contactlinks">
-<a id="wa" className="btn" href={"https://wa.me/573102758946?text=" + encodeURIComponent(contactLabel)} target="_blank" rel="noopener">Abrir WhatsApp de la firma</a>
+<a id="wa" className="btn" href={"https://wa.me/573102758946?text=" + encodeURIComponent(contactLabel)} target="_blank" rel="noopener noreferrer">Abrir WhatsApp de la firma</a>
 <a className="text" href="mailto:T-DEFENDEMOS@outlook.com">T-DEFENDEMOS@outlook.com</a>
 </div>
 </div>
