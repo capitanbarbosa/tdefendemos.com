@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "/firma-blog.html"
+    },
+    {
+      "source": "/contacto",
+      "destination": "/firma-contacto.html"
+    },
+    {
+      "source": "/",
+      "destination": "/firma-inicio.html"
+    },
+    {
+      "source": "/nosotros",
+      "destination": "/firma-nosotros.html"
+    },
+    {
+      "source": "/nuestro-equipo",
+      "destination": "/firma-nuestro-equipo.html"
+    },
+    {
+      "source": "/publicaciones",
+      "destination": "/firma-publicaciones.html"
+    },
+    {
+      "source": "/servicios",
+      "destination": "/firma-servicios.html"
+    }
+  ]
+}
