@@ -27,6 +27,21 @@
     {
       "source": "/servicios",
       "destination": "/firma-servicios.html"
+    },
+    {
+      "source": "/orientacion-juridica",
+      "destination": "/firma-orientacion.html"
+    },
+    {
+      "source": "/orientacion-juridica/citacion-fiscalia",
+      "destination": "/firma-citacion-fiscalia.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
     }
   ]
 }
