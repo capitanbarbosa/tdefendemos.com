@@ -35,6 +35,10 @@
     {
       "source": "/orientacion-juridica/citacion-fiscalia",
       "destination": "/firma-citacion-fiscalia.html"
+    },
+    {
+      "source": "/orientacion-juridica/lesiones-personales",
+      "destination": "/firma-lesiones-personales.html"
     }
   ],
   "redirects": [
