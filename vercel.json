@@ -39,6 +39,14 @@
     {
       "source": "/orientacion-juridica/lesiones-personales",
       "destination": "/firma-lesiones-personales.html"
+    },
+    {
+      "source": "/empresas",
+      "destination": "/firma-empresas.html"
+    },
+    {
+      "source": "/orientacion-juridica/captura-familiar",
+      "destination": "/firma-captura-familiar.html"
     }
   ],
   "redirects": [
