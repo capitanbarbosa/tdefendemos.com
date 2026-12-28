@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/andres-felipe-soto-barrios",
+      "destination": "/firma-andres-felipe-soto-barrios.html"
+    },
+    {
       "source": "/blog",
       "destination": "/firma-blog.html"
     },
@@ -57,3 +61,4 @@
     }
   ]
 }
+
