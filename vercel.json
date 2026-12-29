@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/elina-marcela-merino-ortega",
+      "destination": "/firma-elina-marcela-merino-ortega.html"
+    },
+    {
       "source": "/andres-felipe-soto-barrios",
       "destination": "/firma-andres-felipe-soto-barrios.html"
     },
@@ -61,4 +65,3 @@
     }
   ]
 }
-
