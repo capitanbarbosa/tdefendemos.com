@@ -55,6 +55,10 @@
     {
       "source": "/orientacion-juridica/captura-familiar",
       "destination": "/firma-captura-familiar.html"
+    },
+    {
+      "source": "/orientacion-juridica/proceso-penal-lesiones-personales",
+      "destination": "/firma-proceso-penal-lesiones-personales.html"
     }
   ],
   "redirects": [
@@ -146,6 +150,11 @@
     {
       "source": "/firma-captura-familiar.html",
       "destination": "/orientacion-juridica/captura-familiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-proceso-penal-lesiones-personales.html",
+      "destination": "/orientacion-juridica/proceso-penal-lesiones-personales",
       "statusCode": 301
     }
   ]
