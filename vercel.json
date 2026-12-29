@@ -59,6 +59,10 @@
     {
       "source": "/orientacion-juridica/proceso-penal-lesiones-personales",
       "destination": "/firma-proceso-penal-lesiones-personales.html"
+    },
+    {
+      "source": "/orientacion-juridica/terminacion-anticipada-proceso-penal",
+      "destination": "/firma-terminacion-anticipada-proceso-penal.html"
     }
   ],
   "redirects": [
@@ -155,6 +159,11 @@
     {
       "source": "/firma-proceso-penal-lesiones-personales.html",
       "destination": "/orientacion-juridica/proceso-penal-lesiones-personales",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-terminacion-anticipada-proceso-penal.html",
+      "destination": "/orientacion-juridica/terminacion-anticipada-proceso-penal",
       "statusCode": 301
     }
   ]
