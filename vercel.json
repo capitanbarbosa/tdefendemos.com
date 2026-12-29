@@ -63,6 +63,10 @@
     {
       "source": "/orientacion-juridica/terminacion-anticipada-proceso-penal",
       "destination": "/firma-terminacion-anticipada-proceso-penal.html"
+    },
+    {
+      "source": "/orientacion-juridica/extincion-accion-penal-reparacion-integral",
+      "destination": "/firma-extincion-accion-penal-reparacion-integral.html"
     }
   ],
   "redirects": [
@@ -164,6 +168,11 @@
     {
       "source": "/firma-terminacion-anticipada-proceso-penal.html",
       "destination": "/orientacion-juridica/terminacion-anticipada-proceso-penal",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-extincion-accion-penal-reparacion-integral.html",
+      "destination": "/orientacion-juridica/extincion-accion-penal-reparacion-integral",
       "statusCode": 301
     }
   ]
