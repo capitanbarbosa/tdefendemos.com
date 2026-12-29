@@ -62,6 +62,91 @@
       "source": "/home",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/services",
+      "destination": "/servicios",
+      "statusCode": 301
+    },
+    {
+      "source": "/new-page-1",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-elina-marcela-merino-ortega.html",
+      "destination": "/elina-marcela-merino-ortega",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-andres-felipe-soto-barrios.html",
+      "destination": "/andres-felipe-soto-barrios",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-blog.html",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-contacto.html",
+      "destination": "/contacto",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-inicio.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-nosotros.html",
+      "destination": "/nosotros",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-nuestro-equipo.html",
+      "destination": "/nuestro-equipo",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-publicaciones.html",
+      "destination": "/publicaciones",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-servicios.html",
+      "destination": "/servicios",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-orientacion.html",
+      "destination": "/orientacion-juridica",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-citacion-fiscalia.html",
+      "destination": "/orientacion-juridica/citacion-fiscalia",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-lesiones-personales.html",
+      "destination": "/orientacion-juridica/lesiones-personales",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-empresas.html",
+      "destination": "/empresas",
+      "statusCode": 301
+    },
+    {
+      "source": "/firma-captura-familiar.html",
+      "destination": "/orientacion-juridica/captura-familiar",
+      "statusCode": 301
     }
   ]
 }
